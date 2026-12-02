@@ -36,5 +36,3 @@ The app is still work in progress and uses default styling for now. This is the 
 And this is the app as it is now:
 
 <img src="https://github.com/snuffelmarkt/.github/raw/main/profile/images/app.png" alt="The current listings page" width="70%">
-
-Made by [CootsAndLoons](https://github.com/CootsAndLoons).
